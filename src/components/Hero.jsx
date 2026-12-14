@@ -14,7 +14,7 @@ const Hero = () => {
           <span className="gradient-text">Software Developer</span>
         </h3>
         <p className="description">
-          I am eager to build meaningful websites for clients seeking
+          I am eager to build meaningful software for clients seeking
           comfortable development budget and high satisfaction.
         </p>
         <div className="hero-cta">
